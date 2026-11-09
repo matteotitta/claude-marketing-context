@@ -4,7 +4,7 @@
 
 Claude writes generic copy when it doesn't know your buyer, your competitors or how you sound. These 11 skills build that context once, as files every other skill reads first. For in-house marketers, founders and the agencies working for them.
 
-**Free, MIT licensed. Works in Claude Code, Claude.ai and Cowork.**
+**MIT licensed. Works in Claude Code, Claude.ai and Cowork.**
 
 ---
 
@@ -61,16 +61,16 @@ The quickest way to set those folders up is a free workspace template:
 
 ## What the full version adds
 
-These are free, shortened versions of skills from [Marketing Engineering University](https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth). The course versions add the reference material, worked examples and output templates these leave out, plus agents and hooks that chain the skills and check their own work. Week 2 of Marketing Engineering University turns this context into one positioning core that every asset argues from.
+These are shortened versions of skills from [Marketing Engineering University](https://maven.com/matteo-tittarelli/marketing-engineering-university-genesys-growth). The course versions add the reference material, worked examples and output templates these leave out, plus agents and hooks that chain the skills and check their own work. Week 2 of Marketing Engineering University turns this context into one positioning core that every asset argues from.
 
-## More free plugins
+## More plugins
 
-- [Product launch plugin](https://github.com/matteotitta/claude-marketing-launch)
-- [Website plugin](https://github.com/matteotitta/claude-marketing-website)
-- [AEO plugin](https://github.com/matteotitta/claude-marketing-aeo)
-- [LinkedIn plugin](https://github.com/matteotitta/claude-marketing-linkedin)
-- [Content plugin](https://github.com/matteotitta/claude-marketing-content)
-- [Build your own GTM skills](https://github.com/matteotitta/gtm-skill-template)
+- [Product launch plugin](https://github.com/matteotitta/claude-marketing-launch), free
+- [Website plugin](https://maven.com/matteo-tittarelli/o/e6f079), $29.99 on Maven
+- [AEO plugin](https://maven.com/matteo-tittarelli/o/b376c8), $19.99 on Maven
+- [LinkedIn plugin](https://maven.com/matteo-tittarelli/o/50a538), $19.99 on Maven
+- [Content plugin](https://maven.com/matteo-tittarelli/o/5b9521), $19.99 on Maven
+- [Build your own GTM skills](https://github.com/matteotitta/gtm-skill-template), free
 
 ---
 
