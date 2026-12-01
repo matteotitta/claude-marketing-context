@@ -1,15 +1,22 @@
 {
   "name": "claude-marketing-context",
   "owner": {
-    "name": "Matteo Tittarelli"
+    "name": "Matteo Tittarelli",
+    "url": "https://genesysgrowth.com"
   },
-  "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals.",
+  "metadata": {
+    "description": "Moved to matteotitta/genesys-free-plugins. This entry keeps the old install command working."
+  },
   "plugins": [
     {
       "name": "marketing-context",
-      "source": ".",
       "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals.",
-      "version": "1.0.0"
+      "source": {
+        "source": "git-subdir",
+        "url": "matteotitta/genesys-free-plugins",
+        "path": "plugins/context",
+        "ref": "main"
+      }
     }
   ]
 }
