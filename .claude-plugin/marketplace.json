@@ -13,7 +13,7 @@
       "description": "The context layer every marketing skill reads first: ICP, competitors, positioning, messaging, voice, brand, goals.",
       "source": {
         "source": "git-subdir",
-        "url": "matteotitta/genesys-free-plugins",
+        "url": "https://github.com/matteotitta/genesys-free-plugins.git",
         "path": "plugins/context",
         "ref": "main"
       }
