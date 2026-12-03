@@ -1,3 +1,5 @@
+![claude-marketing-context](.github/social-card.png)
+
 # Marketing context plugin has moved
 
 This plugin now lives in [matteotitta/genesys-free-plugins](https://github.com/matteotitta/genesys-free-plugins/tree/main/plugins/context), next to the other free plugins.
